@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import L from 'leaflet';
+import './Map.css';
 
 // Bearing between two lat/lon points
 const calcBearing = (lat1, lon1, lat2, lon2) => {

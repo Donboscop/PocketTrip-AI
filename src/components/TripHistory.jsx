@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X, History, MapPin, Clock, DollarSign, Trash2, RotateCcw } from 'lucide-react';
+import './TripHistory.css';
 
 const STORAGE_KEY = 'pocket_trip_history';
 

@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { X, MessageCircle, Send, Bot, User, Loader2 } from 'lucide-react';
 import { createTripChat, sendChatMessage, generateLocalChatFallback } from '../services/gemini';
+import './ChatPanel.css';
 
 const SUGGESTIONS = [
   "What should I wear today?",

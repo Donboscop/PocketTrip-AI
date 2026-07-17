@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Search, Navigation, Landmark, Navigation2, Compass, DollarSign } from 'lucide-react';
+import './Sidebar.css';
 
 export default function Sidebar({
   onSubmit,

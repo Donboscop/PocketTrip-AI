@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Compass, Settings, AlertCircle, RefreshCw, Navigation, Sun, Moon, Save, History as HistoryIcon, PlusCircle } from 'lucide-react';
+import './App.css';
 
 // Services
 import { calculateRadius, fetchNearbyPlaces } from './services/overpass';

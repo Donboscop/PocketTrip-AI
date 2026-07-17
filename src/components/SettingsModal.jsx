@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Settings, X, Key, Info } from 'lucide-react';
+import './SettingsModal.css';
 
 /**
  * Helper to fetch stored keys (checking localStorage and then Vite env variables)

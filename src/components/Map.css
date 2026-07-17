@@ -1,0 +1,117 @@
+/* Leaflet Map custom styles */
+.map-container {
+  width: 100%;
+  flex-grow: 1;
+  background-color: #0b0f19;
+  z-index: 1;
+}
+
+/* Dark theme style overrides for Leaflet */
+.leaflet-container {
+  background: #0b0f19 !important;
+}
+
+.leaflet-bar {
+  border: 1px solid var(--border-color) !important;
+  box-shadow: none !important;
+}
+
+.leaflet-bar a {
+  background: var(--bg-surface) !important;
+  color: var(--color-text-primary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+  transition: all 0.2s;
+}
+
+.leaflet-bar a:hover {
+  background: var(--bg-surface-elevated) !important;
+  color: var(--accent-primary) !important;
+}
+
+/* Map Numbered Pin style */
+.custom-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pin-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 2.5px solid var(--bg-main);
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(20, 184, 166, 0.6);
+  transition: all 0.2s;
+}
+
+.custom-pin.start-pin .pin-circle {
+  background: var(--accent-secondary);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.6);
+}
+
+.pin-circle:hover {
+  transform: scale(1.15);
+}
+
+/* Live GPS dot/ring custom pins */
+.gps-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.gps-dot {
+  width: 14px;
+  height: 14px;
+  background: #3b82f6;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.8);
+  z-index: 10;
+}
+
+.gps-ring {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #3b82f6;
+  border-radius: 50%;
+  animation: gpsPulse 2s infinite ease-out;
+  opacity: 0;
+  z-index: 5;
+}
+
+@keyframes gpsPulse {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* Nav active pin styles */
+.pin-circle--active {
+  background: var(--accent-emerald) !important;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.7);
+  animation: navPinPulse 1.5s infinite;
+}
+@keyframes navPinPulse {
+  0%, 100% { box-shadow: 0 0 10px rgba(16,185,129,0.5); }
+  50% { box-shadow: 0 0 22px rgba(16,185,129,0.9); }
+}
+@keyframes navPulse {
+  0%, 100% { box-shadow: 0 0 10px rgba(16,185,129,0.5); }
+  50% { box-shadow: 0 0 22px rgba(16,185,129,0.9); }
+}

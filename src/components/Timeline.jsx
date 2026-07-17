@@ -1,19 +1,20 @@
 import React, { useState } from 'react';
 import { 
-  ChevronUp, 
-  ChevronDown, 
-  Clock, 
-  DollarSign, 
-  Sparkles, 
-  RefreshCw, 
-  MapPin,
-  TrendingUp,
-  Navigation2,
-  Route,
-  Flame,
-  Footprints,
-  Share2
+   ChevronUp, 
+   ChevronDown, 
+   Clock, 
+   DollarSign, 
+   Sparkles, 
+   RefreshCw, 
+   MapPin,
+   TrendingUp,
+   Navigation2,
+   Route,
+   Flame,
+   Footprints,
+   Share2
 } from 'lucide-react';
+import './Timeline.css';
 
 // Time parsing helper
 const parseStartTime = (timeStr) => {
